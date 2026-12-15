@@ -1,0 +1,1001 @@
+record_id,period,gym_type,plan,autopay,features,members,overdue,cancelled_90d
+1,Jun 2025,BJJ,Basic,Yes,5,152,10,0
+2,May 2025,BJJ,Premium,Yes,0,212,10,1
+3,Jan 2026,Fitness,Pro,Yes,4,167,5,0
+4,Oct 2026,BJJ,Pro,No,7,96,19,0
+5,May 2025,BJJ,Pro,No,6,204,4,0
+6,Nov 2026,Fitness,Premium,Yes,5,73,23,1
+7,Aug 2026,Yoga / Pilates,Basic,Yes,7,112,21,1
+8,Nov 2026,Fitness,Pro,No,9,232,1,0
+9,Jun 2025,BJJ,Basic,No,4,172,8,0
+10,Jan 2026,BJJ,Premium,No,7,209,17,0
+11,Mar 2025,Fitness,Basic,Yes,9,103,4,1
+12,Mar 2026,Dance,Pro,Yes,6,8,4,0
+13,Aug 2025,Fitness,Basic,No,0,9,6,0
+14,Aug 2025,Boxing / MMA,Pro,Yes,7,8,11,0
+15,Nov 2026,BJJ,Pro,Yes,8,80,14,1
+16,Feb 2026,Yoga / Pilates,Pro,Yes,8,263,9,0
+17,Nov 2026,Yoga / Pilates,Pro,Yes,3,27,0,0
+18,Aug 2025,Yoga / Pilates,Premium,No,8,8,0,0
+19,Mar 2026,Boxing / MMA,Premium,Yes,7,198,7,0
+20,Jan 2026,BJJ,Premium,No,7,226,7,0
+21,Jun 2026,Boxing / MMA,Pro,Yes,1,201,6,1
+22,Aug 2025,Fitness,Basic,Yes,6,8,1,1
+23,Apr 2026,Boxing / MMA,Basic,Yes,3,45,4,0
+24,May 2025,BJJ,Basic,No,5,8,14,0
+25,Feb 2025,BJJ,Premium,Yes,0,62,0,0
+26,Nov 2026,Boxing / MMA,Pro,Yes,4,131,13,0
+27,Sep 2026,BJJ,Premium,No,0,166,5,0
+28,Nov 2026,Fitness,Pro,Yes,0,287,6,1
+29,Nov 2026,BJJ,Premium,Yes,9,37,7,0
+30,Jan 2025,BJJ,Pro,Yes,5,106,0,0
+31,Feb 2026,Dance,Basic,Yes,6,71,5,0
+32,Jul 2025,Boxing / MMA,Pro,Yes,6,157,8,0
+33,Jul 2026,BJJ,Pro,Yes,7,273,4,0
+34,Nov 2026,Fitness,Pro,Yes,7,65,0,0
+35,Sep 2025,Dance,Premium,Yes,1,64,5,0
+36,Apr 2026,Boxing / MMA,Premium,Yes,1,108,0,0
+37,May 2026,Boxing / MMA,Basic,No,3,150,4,0
+38,Mar 2026,Boxing / MMA,Pro,Yes,4,215,6,0
+39,Dec 2025,Boxing / MMA,Pro,Yes,2,39,12,1
+40,Apr 2025,BJJ,Basic,Yes,7,266,10,0
+41,Apr 2026,Boxing / MMA,Basic,Yes,3,8,6,0
+42,Jul 2026,Dance,Pro,No,8,120,11,0
+43,Oct 2025,Boxing / MMA,Premium,Yes,5,181,19,0
+44,Apr 2026,BJJ,Pro,Yes,5,203,2,0
+45,Mar 2025,Fitness,Pro,No,1,166,7,0
+46,May 2025,Dance,Basic,Yes,5,100,16,0
+47,Oct 2025,BJJ,Basic,Yes,6,312,0,0
+48,Aug 2026,BJJ,Basic,No,5,238,10,0
+49,Sep 2026,Yoga / Pilates,Pro,Yes,8,232,3,0
+50,Mar 2025,BJJ,Basic,Yes,4,48,6,0
+51,Feb 2026,Fitness,Basic,Yes,9,20,10,0
+52,Jan 2025,Yoga / Pilates,Basic,No,10,8,10,0
+53,Oct 2026,Fitness,Basic,No,4,38,8,1
+54,Sep 2025,Yoga / Pilates,Basic,No,8,268,0,0
+55,Sep 2026,Dance,Premium,No,6,244,8,1
+56,Sep 2026,BJJ,Basic,No,7,161,0,1
+57,Jan 2026,Yoga / Pilates,Basic,Yes,10,62,11,1
+58,Dec 2025,BJJ,Pro,Yes,5,256,17,0
+59,Sep 2026,Dance,Basic,Yes,7,149,0,0
+60,Aug 2025,BJJ,Basic,No,8,194,11,0
+61,Mar 2025,Dance,Pro,Yes,7,10,10,0
+62,Dec 2026,BJJ,Pro,Yes,6,19,0,0
+63,Jan 2025,BJJ,Premium,Yes,4,128,9,0
+64,May 2026,Dance,Basic,Yes,5,21,5,0
+65,Jan 2026,Fitness,Basic,Yes,10,268,6,0
+66,Jul 2026,Yoga / Pilates,Pro,Yes,5,118,19,0
+67,Feb 2025,Fitness,Pro,Yes,8,109,11,0
+68,Jan 2026,Fitness,Pro,Yes,5,116,0,0
+69,Apr 2025,Boxing / MMA,Basic,Yes,9,298,0,0
+70,Nov 2026,Boxing / MMA,Basic,Yes,8,127,8,0
+71,Feb 2026,BJJ,Basic,Yes,5,143,1,0
+72,Jun 2026,Boxing / MMA,Premium,No,6,38,7,1
+73,Apr 2026,BJJ,Premium,No,5,279,20,0
+74,May 2026,Boxing / MMA,Basic,Yes,4,86,17,1
+75,Nov 2025,Boxing / MMA,Pro,Yes,3,138,13,1
+76,Dec 2025,BJJ,Premium,Yes,6,297,12,0
+77,Nov 2025,Yoga / Pilates,Premium,Yes,0,58,21,1
+78,Jul 2025,Dance,Premium,Yes,9,8,10,0
+79,Sep 2026,BJJ,Premium,No,5,8,12,1
+80,Jul 2025,Boxing / MMA,Pro,Yes,10,88,6,0
+81,Apr 2026,Boxing / MMA,Pro,Yes,5,223,5,0
+82,Apr 2026,Fitness,Pro,Yes,8,49,9,0
+83,Dec 2025,BJJ,Pro,Yes,11,191,14,0
+84,Jan 2026,BJJ,Premium,Yes,5,110,0,0
+85,Jun 2025,Boxing / MMA,Pro,No,6,299,3,1
+86,May 2025,BJJ,Pro,No,6,140,11,1
+87,Sep 2025,Yoga / Pilates,Premium,Yes,6,123,19,0
+88,Nov 2025,Boxing / MMA,Premium,No,10,129,8,0
+89,Dec 2025,Yoga / Pilates,Pro,No,8,182,0,0
+90,Jan 2025,Yoga / Pilates,Basic,Yes,7,176,0,0
+91,Jul 2026,Yoga / Pilates,Premium,Yes,7,8,0,0
+92,Nov 2026,BJJ,Basic,Yes,6,136,0,0
+93,May 2025,BJJ,Basic,No,5,69,13,0
+94,Nov 2025,Yoga / Pilates,Pro,Yes,6,8,8,0
+95,Oct 2025,Dance,Premium,No,5,135,16,0
+96,Jul 2025,Dance,Pro,Yes,7,268,11,0
+97,Oct 2026,BJJ,Premium,Yes,11,180,0,0
+98,Jun 2026,BJJ,Basic,Yes,4,84,11,1
+99,Sep 2026,BJJ,Pro,Yes,6,66,2,0
+100,Feb 2026,BJJ,Pro,Yes,0,8,12,0
+101,Aug 2026,Dance,Pro,Yes,9,8,20,0
+102,Jul 2025,BJJ,Pro,No,5,8,0,0
+103,Jun 2025,Fitness,Basic,No,5,139,0,0
+104,Sep 2026,Boxing / MMA,Basic,Yes,3,142,13,0
+105,Jul 2026,Dance,Basic,Yes,7,195,6,0
+106,Sep 2025,Yoga / Pilates,Pro,No,6,13,12,1
+107,Oct 2025,BJJ,Basic,No,3,103,2,0
+108,Jun 2025,Fitness,Basic,Yes,6,35,0,0
+109,Oct 2025,Fitness,Basic,Yes,7,69,0,0
+110,Jan 2025,BJJ,Basic,No,2,64,5,0
+111,Oct 2026,Boxing / MMA,Basic,Yes,9,143,1,0
+112,Nov 2025,BJJ,Basic,Yes,7,118,3,0
+113,Jul 2026,Boxing / MMA,Pro,Yes,5,291,0,0
+114,Mar 2026,BJJ,Pro,No,7,261,12,1
+115,Feb 2025,Yoga / Pilates,Basic,Yes,0,49,13,0
+116,Jun 2025,Fitness,Pro,Yes,9,8,16,0
+117,Apr 2026,BJJ,Pro,No,0,172,3,1
+118,Jan 2025,BJJ,Premium,Yes,10,79,9,0
+119,Apr 2026,Boxing / MMA,Pro,No,0,227,12,1
+120,Mar 2026,Yoga / Pilates,Pro,No,8,31,13,0
+121,Feb 2025,Yoga / Pilates,Premium,Yes,0,60,16,0
+122,May 2025,Fitness,Pro,Yes,2,37,0,0
+123,Jan 2026,Yoga / Pilates,Pro,No,6,220,8,0
+124,Jul 2026,BJJ,Pro,Yes,7,162,0,0
+125,Aug 2025,Boxing / MMA,Pro,No,7,170,4,0
+126,Sep 2025,Fitness,Pro,No,3,8,11,0
+127,Nov 2026,BJJ,Premium,Yes,0,180,0,0
+128,Jan 2025,Boxing / MMA,Pro,Yes,1,102,3,0
+129,Mar 2025,Fitness,Basic,Yes,8,61,12,0
+130,Feb 2026,Boxing / MMA,Pro,Yes,4,199,9,1
+131,Apr 2026,BJJ,Premium,No,10,93,0,0
+132,Sep 2026,BJJ,Premium,Yes,2,344,0,0
+133,Mar 2026,BJJ,Basic,No,8,18,1,0
+134,Feb 2025,Dance,Pro,Yes,6,56,2,0
+135,May 2025,Dance,Pro,No,4,192,18,0
+136,Jun 2025,Fitness,Pro,Yes,6,204,11,0
+137,May 2025,BJJ,Basic,Yes,5,193,3,0
+138,Nov 2026,Yoga / Pilates,Pro,Yes,5,246,0,0
+139,Dec 2025,Fitness,Pro,Yes,5,102,10,1
+140,May 2026,Boxing / MMA,Premium,Yes,3,175,4,0
+141,Jan 2026,BJJ,Premium,No,2,13,2,0
+142,Nov 2025,BJJ,Basic,Yes,6,8,20,0
+143,Dec 2026,Yoga / Pilates,Pro,No,8,198,5,0
+144,Feb 2025,Boxing / MMA,Premium,Yes,5,72,0,0
+145,Dec 2026,Boxing / MMA,Premium,Yes,10,119,0,0
+146,Dec 2026,BJJ,Basic,Yes,7,20,6,0
+147,Jul 2026,Dance,Pro,Yes,12,174,6,0
+148,Mar 2026,BJJ,Basic,No,6,8,5,0
+149,Sep 2026,Yoga / Pilates,Pro,No,4,165,3,1
+150,Mar 2025,Fitness,Pro,Yes,8,92,6,1
+151,Nov 2026,Dance,Pro,Yes,4,133,2,0
+152,Oct 2026,Fitness,Premium,Yes,6,37,0,0
+153,Aug 2026,BJJ,Premium,Yes,10,117,2,0
+154,Nov 2026,Fitness,Premium,No,6,38,10,1
+155,May 2026,Yoga / Pilates,Basic,Yes,10,8,0,0
+156,Dec 2026,BJJ,Pro,Yes,2,224,3,1
+157,Sep 2025,BJJ,Pro,Yes,4,124,7,0
+158,Jul 2026,BJJ,Premium,No,11,8,11,0
+159,Mar 2025,Boxing / MMA,Pro,No,8,8,10,0
+160,Mar 2026,BJJ,Pro,Yes,5,86,13,0
+161,Feb 2025,Boxing / MMA,Premium,Yes,8,106,15,0
+162,Nov 2026,Yoga / Pilates,Basic,No,7,112,6,0
+163,Aug 2025,Boxing / MMA,Basic,No,4,45,6,0
+164,Oct 2026,BJJ,Pro,Yes,5,352,5,0
+165,Dec 2025,Fitness,Pro,No,8,80,10,0
+166,Jan 2025,Boxing / MMA,Basic,Yes,10,177,15,0
+167,Sep 2025,Fitness,Premium,No,5,49,1,0
+168,Aug 2025,Boxing / MMA,Premium,Yes,4,240,7,0
+169,Feb 2025,Dance,Pro,No,0,8,13,0
+170,Nov 2026,Yoga / Pilates,Basic,Yes,7,236,0,0
+171,Apr 2026,Yoga / Pilates,Premium,Yes,5,175,0,0
+172,Jul 2026,Boxing / MMA,Premium,Yes,6,202,4,0
+173,Sep 2026,Boxing / MMA,Basic,Yes,8,72,0,0
+174,May 2026,Fitness,Basic,Yes,6,216,0,0
+175,Sep 2026,Fitness,Pro,No,4,40,0,0
+176,Oct 2026,Yoga / Pilates,Premium,Yes,8,59,7,0
+177,Oct 2025,Boxing / MMA,Premium,Yes,11,214,2,0
+178,Oct 2025,Boxing / MMA,Premium,Yes,8,8,1,0
+179,Feb 2026,BJJ,Pro,No,13,209,15,0
+180,Dec 2026,Fitness,Basic,No,4,8,11,1
+181,Sep 2025,Boxing / MMA,Pro,No,3,8,12,0
+182,Aug 2025,Fitness,Basic,No,5,271,19,0
+183,Jul 2025,BJJ,Pro,Yes,2,125,14,0
+184,Dec 2025,Boxing / MMA,Pro,Yes,4,92,17,0
+185,Feb 2025,Boxing / MMA,Premium,No,4,168,0,0
+186,Jul 2026,BJJ,Premium,Yes,1,56,9,0
+187,Aug 2025,Boxing / MMA,Basic,Yes,9,10,19,0
+188,Jan 2025,BJJ,Basic,Yes,8,104,6,0
+189,Dec 2025,Yoga / Pilates,Basic,Yes,5,102,11,0
+190,Dec 2025,Boxing / MMA,Pro,Yes,5,75,1,0
+191,Jun 2025,Yoga / Pilates,Pro,Yes,4,68,11,1
+192,Dec 2025,Boxing / MMA,Premium,No,8,172,0,1
+193,Jan 2026,BJJ,Pro,Yes,4,168,1,0
+194,Mar 2025,BJJ,Pro,Yes,7,140,12,0
+195,Jun 2026,Fitness,Basic,No,2,174,0,0
+196,May 2025,BJJ,Premium,No,3,21,6,0
+197,May 2025,Fitness,Basic,Yes,4,14,11,0
+198,Mar 2026,BJJ,Basic,No,1,8,7,1
+199,Jun 2026,Boxing / MMA,Basic,Yes,5,218,0,0
+200,Sep 2026,Boxing / MMA,Basic,No,5,201,1,0
+201,Feb 2025,BJJ,Premium,Yes,6,8,6,0
+202,May 2026,Fitness,Premium,No,4,192,12,1
+203,May 2026,Yoga / Pilates,Basic,Yes,2,234,11,0
+204,Oct 2025,Fitness,Pro,Yes,8,84,19,0
+205,May 2025,BJJ,Pro,Yes,7,8,17,0
+206,Aug 2025,Fitness,Basic,Yes,3,179,6,0
+207,Jan 2026,BJJ,Basic,Yes,5,108,15,0
+208,Nov 2026,Yoga / Pilates,Premium,Yes,2,372,0,0
+209,Sep 2026,Yoga / Pilates,Premium,Yes,5,80,0,0
+210,May 2025,BJJ,Pro,No,7,35,15,0
+211,Feb 2026,BJJ,Basic,Yes,7,64,15,0
+212,Aug 2025,Yoga / Pilates,Premium,Yes,5,265,8,0
+213,Apr 2025,Boxing / MMA,Basic,No,6,98,0,0
+214,Jan 2025,Yoga / Pilates,Pro,Yes,4,158,8,0
+215,Dec 2026,Boxing / MMA,Basic,Yes,9,8,4,0
+216,Apr 2026,Yoga / Pilates,Pro,No,7,35,18,0
+217,Nov 2026,BJJ,Pro,No,6,8,0,0
+218,Jun 2026,Boxing / MMA,Basic,Yes,4,306,6,0
+219,Jan 2026,Boxing / MMA,Basic,No,5,245,10,0
+220,Jan 2026,BJJ,Premium,No,5,8,16,0
+221,May 2025,Dance,Pro,Yes,5,8,16,0
+222,Jun 2025,Fitness,Basic,Yes,6,101,0,0
+223,Jul 2026,BJJ,Pro,Yes,12,68,9,0
+224,Feb 2026,Fitness,Premium,Yes,11,279,2,0
+225,Aug 2026,Dance,Basic,Yes,5,37,1,1
+226,Feb 2026,BJJ,Basic,No,4,218,0,0
+227,Mar 2025,Boxing / MMA,Premium,Yes,7,37,9,1
+228,Sep 2026,BJJ,Premium,Yes,4,53,9,0
+229,Jun 2025,Fitness,Pro,No,9,155,0,0
+230,Feb 2026,BJJ,Basic,No,10,8,3,0
+231,Feb 2026,BJJ,Pro,Yes,6,27,3,0
+232,Feb 2026,Yoga / Pilates,Pro,No,0,114,9,1
+233,May 2026,Fitness,Pro,Yes,9,54,18,0
+234,Dec 2025,Yoga / Pilates,Basic,No,5,78,9,0
+235,May 2025,Dance,Pro,Yes,3,241,14,0
+236,May 2026,Dance,Premium,No,7,318,1,0
+237,Oct 2025,BJJ,Basic,Yes,13,35,4,1
+238,Mar 2025,Fitness,Premium,Yes,8,148,7,0
+239,Nov 2026,Fitness,Pro,No,4,93,4,0
+240,Nov 2026,Dance,Premium,No,6,153,7,0
+241,Oct 2026,BJJ,Basic,No,4,99,10,1
+242,Jun 2026,Dance,Basic,Yes,4,141,10,0
+243,Dec 2025,Dance,Basic,Yes,7,240,7,0
+244,Apr 2025,Fitness,Premium,Yes,6,201,8,0
+245,Nov 2026,BJJ,Pro,Yes,1,108,5,1
+246,May 2026,Yoga / Pilates,Pro,Yes,5,182,8,0
+247,Dec 2026,Yoga / Pilates,Premium,Yes,12,157,5,0
+248,Sep 2026,Dance,Pro,Yes,9,103,9,0
+249,Jul 2025,BJJ,Pro,No,4,183,17,1
+250,May 2025,Boxing / MMA,Premium,Yes,8,41,12,1
+251,Oct 2026,Boxing / MMA,Pro,Yes,5,81,7,0
+252,Jul 2025,Boxing / MMA,Pro,Yes,8,137,11,0
+253,May 2026,Dance,Pro,Yes,7,19,4,0
+254,Sep 2026,Dance,Premium,Yes,10,189,5,0
+255,Mar 2026,Yoga / Pilates,Pro,No,4,214,6,1
+256,Feb 2026,BJJ,Premium,Yes,4,47,0,0
+257,Aug 2025,Dance,Pro,Yes,7,84,2,0
+258,Feb 2026,Boxing / MMA,Pro,No,10,69,6,0
+259,Jan 2026,BJJ,Pro,Yes,7,8,10,0
+260,Jul 2026,BJJ,Premium,Yes,9,222,4,0
+261,Aug 2025,BJJ,Pro,No,5,321,10,0
+262,Jul 2025,Fitness,Pro,Yes,6,262,11,0
+263,Jun 2025,Yoga / Pilates,Premium,Yes,8,105,12,0
+264,Nov 2025,BJJ,Basic,Yes,4,156,12,0
+265,Jul 2026,Yoga / Pilates,Basic,No,3,196,2,0
+266,Nov 2026,Dance,Basic,Yes,5,74,5,1
+267,Apr 2025,BJJ,Basic,No,5,247,10,0
+268,Sep 2025,Fitness,Pro,Yes,3,128,0,0
+269,Dec 2025,Yoga / Pilates,Basic,Yes,5,174,4,0
+270,Jun 2026,BJJ,Basic,Yes,4,214,15,0
+271,Nov 2025,Boxing / MMA,Pro,Yes,8,8,18,1
+272,Dec 2025,Fitness,Basic,Yes,10,231,14,1
+273,Jun 2025,Yoga / Pilates,Pro,Yes,3,204,8,0
+274,Nov 2026,Fitness,Basic,Yes,9,8,8,1
+275,Nov 2026,Fitness,Basic,No,6,8,1,1
+276,Aug 2026,Boxing / MMA,Pro,Yes,7,50,12,0
+277,Jul 2025,BJJ,Pro,Yes,7,8,6,0
+278,Dec 2026,Fitness,Basic,Yes,3,117,2,1
+279,May 2026,Fitness,Pro,Yes,7,186,20,0
+280,Feb 2025,Yoga / Pilates,Basic,Yes,8,21,11,0
+281,Sep 2025,Yoga / Pilates,Basic,No,7,69,12,0
+282,Mar 2025,Dance,Basic,Yes,5,247,1,0
+283,May 2026,BJJ,Premium,Yes,8,228,8,0
+284,Aug 2026,BJJ,Pro,No,7,8,5,0
+285,Nov 2026,Boxing / MMA,Basic,Yes,10,264,15,0
+286,May 2025,BJJ,Basic,Yes,6,54,1,0
+287,Mar 2026,Dance,Basic,Yes,10,162,7,0
+288,Oct 2026,Boxing / MMA,Basic,Yes,3,53,0,0
+289,Feb 2025,Dance,Premium,No,2,61,19,1
+290,Sep 2025,Fitness,Pro,No,8,295,0,0
+291,May 2026,Boxing / MMA,Basic,Yes,6,226,14,0
+292,Dec 2026,BJJ,Basic,Yes,4,8,15,0
+293,Jul 2025,Yoga / Pilates,Basic,No,3,112,7,0
+294,Apr 2026,Boxing / MMA,Premium,No,9,21,17,0
+295,May 2026,BJJ,Pro,No,4,187,15,0
+296,Jul 2025,Yoga / Pilates,Pro,Yes,5,14,9,0
+297,Nov 2026,Fitness,Basic,Yes,6,175,12,0
+298,Mar 2026,Fitness,Pro,Yes,6,206,10,0
+299,Mar 2026,Boxing / MMA,Basic,Yes,7,313,7,0
+300,Jun 2026,Boxing / MMA,Basic,Yes,14,148,12,0
+301,Jun 2025,Yoga / Pilates,Premium,No,4,85,0,0
+302,Feb 2026,Yoga / Pilates,Premium,Yes,3,254,14,0
+303,Oct 2026,BJJ,Pro,Yes,3,171,21,0
+304,Jun 2025,BJJ,Basic,Yes,7,8,0,0
+305,Sep 2026,BJJ,Basic,Yes,5,173,16,0
+306,Feb 2025,BJJ,Premium,Yes,9,251,0,0
+307,Dec 2026,Yoga / Pilates,Premium,Yes,9,180,0,0
+308,Sep 2026,BJJ,Basic,Yes,8,173,0,0
+309,Sep 2026,Boxing / MMA,Basic,Yes,3,315,21,0
+310,Oct 2026,Dance,Pro,Yes,4,291,19,0
+311,Oct 2026,Yoga / Pilates,Pro,No,2,132,15,0
+312,May 2025,BJJ,Pro,Yes,9,170,5,0
+313,Nov 2026,BJJ,Pro,Yes,7,17,14,0
+314,Mar 2025,Yoga / Pilates,Pro,Yes,7,43,9,0
+315,Jan 2025,Fitness,Premium,Yes,5,8,12,0
+316,Mar 2025,BJJ,Basic,Yes,4,190,4,0
+317,Feb 2025,Fitness,Basic,Yes,1,91,18,1
+318,Mar 2026,Dance,Basic,Yes,6,216,0,0
+319,May 2025,Fitness,Pro,Yes,4,29,7,0
+320,Oct 2025,BJJ,Basic,Yes,5,193,11,1
+321,Jun 2025,BJJ,Basic,No,3,230,6,0
+322,Feb 2026,Yoga / Pilates,Basic,No,3,83,15,0
+323,Nov 2026,Boxing / MMA,Basic,Yes,7,8,14,0
+324,Jul 2026,Fitness,Pro,Yes,8,329,12,0
+325,May 2025,Fitness,Pro,No,2,28,11,0
+326,Jun 2025,BJJ,Pro,No,9,50,4,0
+327,Apr 2025,Boxing / MMA,Pro,No,7,154,0,0
+328,Dec 2026,Fitness,Basic,Yes,7,49,12,1
+329,Mar 2026,Yoga / Pilates,Premium,No,5,215,13,0
+330,Apr 2025,Yoga / Pilates,Premium,Yes,10,64,4,0
+331,Sep 2026,BJJ,Premium,Yes,6,8,0,0
+332,Aug 2026,BJJ,Pro,Yes,1,54,21,1
+333,Jan 2025,BJJ,Premium,Yes,7,159,26,0
+334,Aug 2026,Yoga / Pilates,Pro,Yes,10,109,3,0
+335,Aug 2026,Fitness,Pro,No,3,114,1,0
+336,Oct 2026,Fitness,Basic,No,8,8,3,1
+337,Jan 2025,Dance,Premium,No,2,333,15,0
+338,Jul 2026,BJJ,Premium,Yes,2,52,11,0
+339,Sep 2025,Boxing / MMA,Basic,Yes,7,119,9,0
+340,Jan 2025,Yoga / Pilates,Basic,Yes,1,85,8,0
+341,Aug 2025,Boxing / MMA,Premium,Yes,4,179,24,0
+342,Aug 2025,Fitness,Pro,Yes,6,105,9,0
+343,Jun 2026,Dance,Pro,Yes,13,69,4,0
+344,Mar 2025,Dance,Pro,No,6,210,1,1
+345,Nov 2025,Boxing / MMA,Basic,No,11,55,12,0
+346,Mar 2025,Yoga / Pilates,Premium,Yes,3,8,4,0
+347,Jul 2025,Boxing / MMA,Basic,No,9,74,8,0
+348,Feb 2026,Yoga / Pilates,Pro,Yes,5,54,0,0
+349,May 2025,Yoga / Pilates,Pro,Yes,7,36,13,0
+350,Sep 2025,Yoga / Pilates,Pro,No,7,149,6,0
+351,Jun 2025,BJJ,Premium,Yes,7,192,8,0
+352,Aug 2026,BJJ,Premium,Yes,5,259,6,0
+353,May 2025,BJJ,Pro,No,3,281,3,0
+354,May 2025,Boxing / MMA,Premium,Yes,3,194,17,0
+355,Jul 2026,BJJ,Pro,Yes,6,209,9,0
+356,Jan 2025,BJJ,Premium,Yes,2,160,13,0
+357,Nov 2026,Boxing / MMA,Premium,Yes,5,8,1,0
+358,Nov 2025,BJJ,Basic,Yes,9,124,18,0
+359,Dec 2026,Fitness,Basic,No,0,386,4,1
+360,Mar 2025,BJJ,Basic,Yes,2,255,13,0
+361,Feb 2026,Fitness,Basic,Yes,11,235,13,1
+362,Jan 2026,BJJ,Premium,Yes,10,8,16,0
+363,Aug 2026,BJJ,Pro,Yes,5,8,1,0
+364,Oct 2025,Fitness,Basic,No,7,272,16,1
+365,Nov 2026,BJJ,Pro,No,6,234,3,0
+366,Dec 2026,Boxing / MMA,Basic,Yes,3,8,19,0
+367,Oct 2026,Dance,Premium,Yes,5,8,1,0
+368,Dec 2026,Yoga / Pilates,Basic,Yes,3,68,9,0
+369,May 2026,Fitness,Pro,Yes,7,170,2,0
+370,Nov 2026,Yoga / Pilates,Pro,Yes,2,102,3,0
+371,Sep 2026,BJJ,Premium,No,6,86,7,0
+372,Jun 2025,BJJ,Basic,Yes,4,212,7,0
+373,Aug 2026,Fitness,Pro,No,2,175,0,0
+374,Apr 2026,Boxing / MMA,Pro,Yes,6,66,15,0
+375,Apr 2025,Fitness,Pro,No,5,136,4,1
+376,Feb 2026,Dance,Basic,Yes,7,34,4,0
+377,Jul 2026,BJJ,Basic,No,1,72,2,0
+378,May 2026,BJJ,Premium,Yes,8,221,7,0
+379,Jun 2025,BJJ,Basic,Yes,5,221,15,1
+380,Feb 2025,Boxing / MMA,Basic,Yes,4,221,7,0
+381,Mar 2025,Boxing / MMA,Premium,Yes,5,148,5,0
+382,Nov 2025,Fitness,Pro,Yes,3,215,8,0
+383,Dec 2025,BJJ,Basic,Yes,7,11,12,0
+384,Apr 2026,Boxing / MMA,Basic,Yes,6,142,0,0
+385,Jun 2026,BJJ,Pro,Yes,3,21,2,0
+386,Apr 2026,BJJ,Premium,Yes,10,198,2,0
+387,Dec 2025,Fitness,Pro,Yes,13,251,11,0
+388,Jul 2025,Fitness,Basic,Yes,3,8,11,0
+389,Aug 2026,BJJ,Pro,Yes,7,158,12,0
+390,Mar 2025,Fitness,Basic,Yes,2,59,15,1
+391,Jan 2026,Fitness,Basic,No,1,57,2,0
+392,May 2025,Boxing / MMA,Premium,No,0,251,10,1
+393,Jan 2025,BJJ,Basic,Yes,3,298,3,0
+394,May 2026,Boxing / MMA,Pro,Yes,8,182,4,0
+395,Sep 2026,Boxing / MMA,Basic,Yes,0,152,12,0
+396,Mar 2025,Yoga / Pilates,Premium,Yes,6,109,2,0
+397,Oct 2026,BJJ,Basic,No,6,135,4,0
+398,Feb 2026,Yoga / Pilates,Pro,Yes,3,167,16,0
+399,Mar 2026,Yoga / Pilates,Pro,Yes,5,150,0,1
+400,Mar 2025,BJJ,Pro,Yes,5,49,2,0
+401,Jul 2026,Boxing / MMA,Premium,Yes,5,121,10,0
+402,Jul 2025,Fitness,Basic,Yes,7,8,8,0
+403,Jul 2025,BJJ,Premium,Yes,9,8,2,0
+404,Apr 2026,Boxing / MMA,Premium,Yes,9,252,5,0
+405,Mar 2026,BJJ,Basic,Yes,5,33,7,0
+406,Jul 2025,Fitness,Premium,Yes,3,182,12,0
+407,Jun 2025,Boxing / MMA,Basic,Yes,9,221,6,0
+408,Jul 2025,Dance,Pro,No,4,119,13,1
+409,Oct 2026,BJJ,Pro,Yes,3,202,4,1
+410,Feb 2025,Boxing / MMA,Premium,Yes,7,105,20,1
+411,Jul 2025,Boxing / MMA,Basic,No,5,8,4,1
+412,Dec 2025,Fitness,Basic,No,7,125,12,0
+413,Sep 2025,Fitness,Premium,Yes,4,60,11,0
+414,Aug 2025,Yoga / Pilates,Premium,Yes,5,260,18,1
+415,Oct 2025,Yoga / Pilates,Premium,Yes,5,310,0,0
+416,Dec 2026,BJJ,Basic,Yes,5,135,0,1
+417,Sep 2025,Dance,Basic,No,0,157,1,1
+418,Feb 2026,BJJ,Basic,Yes,7,273,13,0
+419,May 2026,Boxing / MMA,Basic,Yes,6,277,0,0
+420,May 2025,BJJ,Pro,Yes,9,206,29,0
+421,Jul 2026,Boxing / MMA,Premium,Yes,3,8,9,0
+422,Jan 2025,BJJ,Basic,No,7,164,23,1
+423,Aug 2025,Dance,Pro,Yes,7,218,13,0
+424,Apr 2025,Boxing / MMA,Pro,Yes,8,8,10,1
+425,Aug 2026,Dance,Pro,Yes,7,28,14,0
+426,Aug 2026,BJJ,Basic,Yes,4,266,1,0
+427,Sep 2025,Boxing / MMA,Pro,Yes,5,149,10,0
+428,Jul 2026,Fitness,Pro,Yes,9,331,9,0
+429,Nov 2025,BJJ,Pro,No,11,8,11,1
+430,Jul 2026,Dance,Pro,Yes,6,147,9,0
+431,Sep 2025,BJJ,Pro,Yes,9,234,8,0
+432,Dec 2026,Fitness,Pro,Yes,9,99,30,0
+433,Apr 2026,Fitness,Pro,No,6,106,10,1
+434,Sep 2025,Dance,Pro,Yes,5,298,7,0
+435,Sep 2025,BJJ,Basic,Yes,10,8,0,0
+436,Feb 2025,Yoga / Pilates,Premium,Yes,2,217,6,0
+437,Apr 2025,Fitness,Basic,Yes,3,228,4,0
+438,Oct 2025,Yoga / Pilates,Basic,Yes,5,160,5,0
+439,Aug 2025,BJJ,Pro,No,9,107,0,0
+440,Jan 2025,Fitness,Basic,No,7,251,2,0
+441,Feb 2025,Yoga / Pilates,Premium,Yes,4,94,5,0
+442,Feb 2026,Boxing / MMA,Pro,Yes,11,8,7,0
+443,Nov 2026,Boxing / MMA,Basic,No,3,29,5,1
+444,Jun 2025,BJJ,Pro,Yes,10,243,4,0
+445,Jun 2025,Boxing / MMA,Basic,Yes,12,235,1,0
+446,Jun 2025,Fitness,Basic,Yes,7,155,12,0
+447,Sep 2025,Boxing / MMA,Basic,Yes,6,86,14,0
+448,Aug 2025,BJJ,Basic,No,9,27,6,1
+449,Nov 2025,Dance,Basic,No,3,121,4,1
+450,Mar 2026,Boxing / MMA,Pro,No,5,8,4,0
+451,Jan 2025,Yoga / Pilates,Premium,No,7,213,9,1
+452,Jul 2025,Dance,Pro,Yes,0,131,13,1
+453,Dec 2025,Boxing / MMA,Pro,No,3,298,3,0
+454,May 2026,Fitness,Basic,No,5,273,19,1
+455,Dec 2025,Yoga / Pilates,Premium,No,2,135,0,0
+456,Jul 2026,BJJ,Basic,Yes,12,125,4,0
+457,Mar 2026,BJJ,Premium,Yes,5,23,7,0
+458,Aug 2026,Dance,Pro,Yes,5,137,10,0
+459,Jan 2025,Fitness,Premium,Yes,7,43,4,0
+460,Jan 2025,Fitness,Pro,No,3,116,0,0
+461,Oct 2025,Dance,Pro,Yes,7,292,6,1
+462,Aug 2025,Yoga / Pilates,Premium,Yes,2,39,17,1
+463,May 2025,Boxing / MMA,Basic,Yes,3,238,6,1
+464,Nov 2026,BJJ,Pro,No,11,366,0,0
+465,Jul 2025,BJJ,Pro,Yes,1,155,10,0
+466,May 2025,Boxing / MMA,Pro,Yes,5,19,4,0
+467,May 2026,Fitness,Basic,Yes,5,85,0,0
+468,Jan 2026,Fitness,Pro,No,6,69,4,0
+469,Jan 2025,Yoga / Pilates,Pro,No,7,18,10,0
+470,Jun 2025,BJJ,Pro,No,0,202,0,0
+471,Nov 2026,BJJ,Pro,Yes,3,65,5,0
+472,Nov 2025,Yoga / Pilates,Basic,Yes,8,231,2,0
+473,Jan 2025,BJJ,Basic,Yes,6,133,15,0
+474,May 2025,Fitness,Basic,Yes,11,71,1,0
+475,Aug 2026,BJJ,Basic,Yes,5,324,13,0
+476,Aug 2026,Yoga / Pilates,Basic,Yes,9,38,17,0
+477,Nov 2026,BJJ,Basic,No,4,345,14,1
+478,Apr 2026,BJJ,Basic,Yes,6,183,6,0
+479,Jan 2026,Yoga / Pilates,Basic,Yes,4,56,6,0
+480,Nov 2026,BJJ,Basic,Yes,4,80,14,0
+481,Aug 2025,Dance,Basic,No,4,116,5,0
+482,Jan 2026,Dance,Basic,Yes,5,119,12,0
+483,Sep 2025,BJJ,Basic,Yes,10,239,0,0
+484,Nov 2025,Yoga / Pilates,Pro,Yes,11,145,4,0
+485,Nov 2025,Fitness,Pro,No,2,8,13,0
+486,Jan 2025,Boxing / MMA,Basic,Yes,3,230,6,0
+487,Jan 2026,BJJ,Basic,Yes,1,124,0,0
+488,May 2025,Dance,Basic,Yes,8,72,23,0
+489,Jul 2025,BJJ,Pro,Yes,3,174,11,0
+490,Jan 2025,BJJ,Basic,Yes,3,8,8,0
+491,Sep 2025,Boxing / MMA,Premium,Yes,3,8,10,0
+492,Feb 2025,Boxing / MMA,Basic,Yes,10,215,3,0
+493,Apr 2025,Fitness,Pro,Yes,3,44,16,1
+494,Mar 2025,BJJ,Pro,No,7,210,12,1
+495,Jan 2025,BJJ,Basic,Yes,4,17,2,1
+496,May 2025,Fitness,Pro,No,3,8,10,1
+497,May 2025,Yoga / Pilates,Basic,No,3,272,18,0
+498,Feb 2025,BJJ,Basic,No,8,101,9,0
+499,Nov 2026,BJJ,Pro,Yes,8,8,10,0
+500,Mar 2026,Fitness,Premium,Yes,9,93,5,0
+501,Jan 2025,Dance,Premium,Yes,2,8,16,1
+502,Jul 2025,BJJ,Pro,Yes,10,120,0,0
+503,Nov 2026,Yoga / Pilates,Basic,No,5,8,6,0
+504,Sep 2025,Yoga / Pilates,Pro,No,4,120,14,1
+505,Apr 2026,Yoga / Pilates,Pro,Yes,3,159,5,0
+506,May 2026,BJJ,Premium,Yes,0,127,0,0
+507,Apr 2025,Dance,Pro,Yes,2,80,0,0
+508,Apr 2025,Dance,Premium,Yes,3,83,4,0
+509,Apr 2026,Yoga / Pilates,Basic,No,0,80,0,0
+510,Jul 2026,Dance,Premium,No,11,8,13,1
+511,Nov 2025,Boxing / MMA,Pro,Yes,4,183,12,0
+512,Jul 2026,Fitness,Basic,No,1,104,1,0
+513,Aug 2025,BJJ,Pro,Yes,7,30,6,0
+514,Feb 2026,Dance,Basic,No,7,256,0,1
+515,Mar 2026,BJJ,Premium,No,8,228,8,0
+516,Jan 2026,Boxing / MMA,Pro,Yes,3,68,9,1
+517,Sep 2025,BJJ,Pro,Yes,6,225,0,0
+518,Dec 2025,Yoga / Pilates,Pro,Yes,9,106,0,0
+519,Oct 2025,Boxing / MMA,Premium,Yes,8,8,8,0
+520,Aug 2026,BJJ,Premium,Yes,3,315,0,0
+521,Feb 2025,Fitness,Basic,Yes,6,21,9,0
+522,Jun 2025,BJJ,Basic,Yes,4,214,2,0
+523,Mar 2026,Fitness,Basic,Yes,9,169,0,0
+524,May 2025,Fitness,Basic,Yes,0,223,4,0
+525,Nov 2025,Boxing / MMA,Pro,Yes,4,192,13,0
+526,Aug 2026,BJJ,Basic,Yes,2,46,14,0
+527,Jun 2025,Fitness,Pro,Yes,0,205,10,1
+528,Nov 2025,Fitness,Pro,Yes,11,64,12,0
+529,Aug 2026,Dance,Pro,Yes,4,105,4,0
+530,Sep 2026,Boxing / MMA,Pro,Yes,6,53,16,1
+531,Nov 2026,Dance,Pro,No,7,257,20,0
+532,Feb 2026,Dance,Basic,No,3,131,3,0
+533,May 2026,Fitness,Premium,No,7,188,0,0
+534,Apr 2025,Yoga / Pilates,Pro,No,3,85,7,1
+535,Jan 2025,Dance,Basic,Yes,6,80,9,0
+536,Mar 2026,Yoga / Pilates,Pro,Yes,5,8,0,0
+537,Aug 2026,Boxing / MMA,Basic,Yes,7,179,0,0
+538,Mar 2025,Yoga / Pilates,Premium,Yes,1,293,19,0
+539,Aug 2025,Fitness,Basic,Yes,0,97,2,0
+540,Apr 2026,Dance,Basic,Yes,5,144,14,0
+541,Apr 2025,Dance,Basic,Yes,1,8,14,0
+542,Mar 2025,BJJ,Basic,No,7,8,20,0
+543,Oct 2026,BJJ,Pro,No,8,8,16,0
+544,Mar 2025,Boxing / MMA,Pro,Yes,4,269,0,0
+545,Feb 2026,BJJ,Premium,No,4,16,11,0
+546,Apr 2025,BJJ,Basic,Yes,8,160,17,0
+547,Jul 2025,BJJ,Pro,No,0,217,18,1
+548,Mar 2025,Boxing / MMA,Premium,Yes,6,393,17,0
+549,Jul 2026,Dance,Basic,Yes,5,361,16,0
+550,May 2026,BJJ,Pro,Yes,2,171,0,0
+551,Feb 2025,Boxing / MMA,Basic,Yes,2,292,2,0
+552,Sep 2026,BJJ,Pro,No,7,90,7,0
+553,Sep 2026,Boxing / MMA,Basic,No,9,156,29,1
+554,Dec 2026,Yoga / Pilates,Basic,Yes,7,12,1,0
+555,Jul 2025,Yoga / Pilates,Pro,Yes,8,39,3,0
+556,May 2025,BJJ,Pro,Yes,8,8,15,0
+557,May 2026,Yoga / Pilates,Pro,No,6,217,8,0
+558,Dec 2026,Yoga / Pilates,Pro,Yes,4,266,18,0
+559,Mar 2026,BJJ,Basic,Yes,8,273,10,0
+560,Jul 2026,Boxing / MMA,Pro,No,7,205,0,1
+561,Sep 2026,Dance,Premium,Yes,5,81,11,0
+562,Apr 2025,Fitness,Basic,Yes,11,70,10,0
+563,Jun 2026,Yoga / Pilates,Basic,Yes,6,102,4,0
+564,Jan 2025,Boxing / MMA,Pro,Yes,7,224,11,0
+565,Mar 2026,Dance,Pro,No,4,124,16,1
+566,Dec 2025,BJJ,Premium,No,7,44,0,0
+567,Dec 2026,Fitness,Pro,Yes,4,8,10,0
+568,Oct 2025,Boxing / MMA,Basic,Yes,13,76,4,0
+569,Mar 2026,BJJ,Basic,No,5,145,11,0
+570,May 2025,Boxing / MMA,Pro,No,1,8,7,1
+571,Aug 2026,Yoga / Pilates,Basic,Yes,7,151,20,1
+572,Mar 2025,Fitness,Pro,No,1,129,5,1
+573,Sep 2026,Boxing / MMA,Pro,No,7,224,4,0
+574,Nov 2025,BJJ,Basic,Yes,8,8,18,0
+575,Mar 2026,BJJ,Pro,Yes,11,159,5,0
+576,Oct 2025,Boxing / MMA,Premium,Yes,6,124,10,0
+577,Sep 2026,BJJ,Pro,No,5,103,3,0
+578,Mar 2026,BJJ,Pro,No,3,103,0,0
+579,Sep 2025,Yoga / Pilates,Basic,Yes,10,8,2,0
+580,Jun 2026,Yoga / Pilates,Basic,Yes,2,97,19,0
+581,Aug 2026,BJJ,Pro,No,13,71,24,0
+582,May 2026,Fitness,Premium,Yes,3,117,7,0
+583,Feb 2026,Yoga / Pilates,Pro,Yes,4,249,3,0
+584,Sep 2025,BJJ,Pro,Yes,7,105,12,0
+585,Jul 2026,Dance,Basic,Yes,4,111,1,0
+586,Dec 2026,Yoga / Pilates,Pro,No,10,250,11,0
+587,Aug 2025,BJJ,Pro,No,6,8,14,0
+588,Jan 2025,Boxing / MMA,Basic,Yes,9,142,2,0
+589,Jul 2025,Dance,Basic,Yes,10,81,13,0
+590,Aug 2026,BJJ,Basic,No,3,205,1,0
+591,Mar 2026,BJJ,Basic,Yes,6,105,14,0
+592,Feb 2025,Yoga / Pilates,Premium,No,7,183,1,0
+593,Jun 2026,Fitness,Pro,No,7,107,5,0
+594,Aug 2025,BJJ,Basic,No,3,161,3,0
+595,Nov 2025,Fitness,Pro,Yes,7,234,12,0
+596,Sep 2026,Dance,Premium,No,7,182,11,0
+597,Jul 2026,Fitness,Basic,Yes,7,8,7,0
+598,Jan 2025,Yoga / Pilates,Basic,Yes,6,132,2,0
+599,Nov 2025,Boxing / MMA,Premium,Yes,5,8,13,0
+600,Sep 2025,Fitness,Pro,Yes,5,59,6,0
+601,Aug 2026,BJJ,Pro,Yes,5,186,18,0
+602,Oct 2026,BJJ,Premium,No,5,88,7,1
+603,May 2025,Boxing / MMA,Pro,Yes,1,316,10,0
+604,Mar 2026,Boxing / MMA,Premium,Yes,6,221,0,0
+605,Jan 2026,Dance,Basic,Yes,4,164,6,0
+606,Dec 2025,Yoga / Pilates,Basic,Yes,7,8,6,0
+607,Jun 2026,BJJ,Basic,Yes,12,232,12,0
+608,Dec 2025,Boxing / MMA,Basic,Yes,2,94,7,0
+609,Oct 2025,Boxing / MMA,Pro,Yes,9,286,2,0
+610,May 2026,BJJ,Pro,No,7,75,7,0
+611,Oct 2025,Boxing / MMA,Pro,Yes,8,154,4,0
+612,Apr 2025,BJJ,Pro,No,5,49,0,0
+613,Nov 2026,Yoga / Pilates,Basic,Yes,5,99,14,0
+614,May 2025,Boxing / MMA,Pro,No,1,278,2,1
+615,Aug 2025,Fitness,Pro,Yes,4,58,15,1
+616,Dec 2025,Fitness,Basic,Yes,4,120,5,0
+617,Oct 2025,Boxing / MMA,Premium,No,6,105,22,0
+618,Jan 2025,BJJ,Pro,Yes,2,201,8,0
+619,Oct 2026,Boxing / MMA,Basic,Yes,1,8,23,0
+620,Mar 2026,Fitness,Basic,Yes,12,12,14,0
+621,Jul 2026,Boxing / MMA,Basic,Yes,2,236,6,1
+622,Apr 2025,Fitness,Premium,No,6,8,4,0
+623,Jan 2026,Yoga / Pilates,Premium,Yes,8,25,15,0
+624,Aug 2025,BJJ,Basic,Yes,4,26,0,0
+625,Jul 2026,Dance,Basic,No,6,96,21,1
+626,Mar 2025,Boxing / MMA,Premium,Yes,1,331,0,0
+627,Nov 2025,BJJ,Premium,Yes,4,115,12,0
+628,Apr 2026,BJJ,Premium,Yes,9,78,20,0
+629,May 2026,Boxing / MMA,Pro,Yes,10,243,23,0
+630,Sep 2025,BJJ,Basic,Yes,8,32,7,0
+631,Nov 2025,Boxing / MMA,Basic,No,6,114,1,0
+632,Jan 2025,Fitness,Pro,No,9,39,19,0
+633,Aug 2026,Yoga / Pilates,Pro,Yes,4,141,19,1
+634,May 2026,Fitness,Pro,Yes,6,114,4,0
+635,Nov 2025,Fitness,Pro,Yes,6,363,13,0
+636,Nov 2026,Fitness,Pro,No,3,193,21,0
+637,Aug 2025,BJJ,Pro,No,7,8,15,1
+638,Oct 2026,BJJ,Pro,Yes,3,141,7,1
+639,Oct 2025,Fitness,Premium,No,8,26,9,0
+640,Feb 2025,Dance,Basic,Yes,0,8,0,0
+641,Oct 2025,Yoga / Pilates,Premium,No,7,301,1,0
+642,Oct 2025,BJJ,Basic,Yes,4,8,5,0
+643,Dec 2025,Fitness,Pro,No,0,8,3,0
+644,Aug 2025,Boxing / MMA,Pro,No,3,215,7,1
+645,Nov 2026,BJJ,Pro,Yes,4,8,5,0
+646,May 2025,Fitness,Pro,No,0,8,6,0
+647,Mar 2025,BJJ,Pro,Yes,12,238,9,0
+648,Aug 2025,Fitness,Pro,No,10,55,8,0
+649,Feb 2025,BJJ,Premium,No,7,153,10,0
+650,Sep 2026,Fitness,Pro,Yes,7,254,9,0
+651,Jan 2026,Yoga / Pilates,Basic,Yes,4,303,5,0
+652,May 2026,BJJ,Pro,Yes,5,265,2,0
+653,Feb 2025,BJJ,Basic,No,10,173,13,0
+654,Jan 2025,Boxing / MMA,Premium,No,2,146,5,0
+655,Jan 2026,Fitness,Basic,Yes,4,242,3,0
+656,Mar 2025,Yoga / Pilates,Pro,Yes,3,106,4,1
+657,Apr 2025,BJJ,Premium,No,5,181,16,0
+658,May 2025,Fitness,Pro,Yes,1,269,0,0
+659,Jul 2026,Dance,Premium,Yes,0,112,5,0
+660,Sep 2026,BJJ,Pro,No,5,60,12,0
+661,Nov 2026,Boxing / MMA,Basic,Yes,7,154,7,0
+662,Oct 2026,BJJ,Premium,Yes,8,212,5,0
+663,Mar 2025,Boxing / MMA,Pro,Yes,5,8,17,1
+664,Mar 2025,Boxing / MMA,Basic,Yes,8,61,7,0
+665,Sep 2025,Boxing / MMA,Premium,Yes,9,242,11,0
+666,Feb 2025,Boxing / MMA,Basic,Yes,4,239,8,1
+667,Dec 2026,BJJ,Premium,No,12,142,2,0
+668,Feb 2026,Boxing / MMA,Pro,Yes,7,8,7,0
+669,Aug 2025,Boxing / MMA,Pro,Yes,12,186,14,0
+670,Oct 2025,Boxing / MMA,Pro,Yes,1,64,1,1
+671,Apr 2025,Boxing / MMA,Basic,No,5,64,21,0
+672,Feb 2026,Fitness,Pro,Yes,4,230,0,0
+673,Sep 2026,BJJ,Basic,No,4,156,16,0
+674,Jan 2026,Fitness,Premium,Yes,6,10,12,0
+675,Jul 2026,BJJ,Pro,Yes,7,108,7,0
+676,Sep 2026,Boxing / MMA,Basic,No,4,128,0,0
+677,Feb 2025,Boxing / MMA,Basic,Yes,5,205,16,0
+678,Jun 2026,BJJ,Pro,Yes,8,44,9,0
+679,Jul 2026,Boxing / MMA,Pro,Yes,8,282,6,0
+680,Apr 2025,BJJ,Pro,Yes,4,256,6,0
+681,Oct 2025,BJJ,Premium,Yes,4,132,4,0
+682,Dec 2025,BJJ,Premium,Yes,4,215,12,0
+683,Nov 2025,Fitness,Pro,Yes,7,54,3,0
+684,Oct 2025,Boxing / MMA,Basic,Yes,4,192,1,0
+685,Dec 2025,Fitness,Pro,Yes,14,51,7,0
+686,Jan 2026,Boxing / MMA,Pro,No,9,99,7,1
+687,Aug 2025,BJJ,Basic,No,6,144,0,0
+688,Sep 2026,BJJ,Pro,No,8,142,6,0
+689,Jul 2025,Yoga / Pilates,Premium,Yes,4,100,16,1
+690,Dec 2026,Fitness,Basic,Yes,4,32,10,0
+691,May 2026,Boxing / MMA,Pro,No,7,64,8,0
+692,Aug 2025,Yoga / Pilates,Basic,No,6,70,10,0
+693,Apr 2025,Boxing / MMA,Pro,Yes,9,71,11,0
+694,Jul 2026,Fitness,Basic,No,5,102,24,0
+695,Aug 2025,BJJ,Pro,Yes,5,8,10,0
+696,Nov 2025,BJJ,Basic,Yes,3,237,13,0
+697,Nov 2026,Yoga / Pilates,Basic,Yes,6,201,12,0
+698,Aug 2025,Fitness,Basic,Yes,8,127,13,1
+699,Oct 2025,Fitness,Pro,Yes,9,30,9,0
+700,Sep 2025,Fitness,Pro,Yes,13,129,13,1
+701,Nov 2026,BJJ,Pro,Yes,4,56,11,0
+702,Aug 2026,BJJ,Premium,No,7,8,0,0
+703,Feb 2026,Yoga / Pilates,Pro,No,4,96,9,0
+704,Dec 2025,BJJ,Premium,Yes,3,340,1,1
+705,Jun 2026,BJJ,Basic,Yes,7,259,4,0
+706,Apr 2025,BJJ,Pro,Yes,2,241,6,0
+707,Nov 2026,Yoga / Pilates,Pro,Yes,8,340,3,0
+708,Apr 2025,Yoga / Pilates,Basic,Yes,0,8,18,0
+709,Feb 2026,Boxing / MMA,Pro,No,3,168,13,1
+710,Apr 2026,Fitness,Pro,Yes,6,77,6,0
+711,Aug 2025,Fitness,Basic,Yes,10,8,4,0
+712,May 2025,Boxing / MMA,Basic,Yes,6,214,7,0
+713,Jul 2025,Fitness,Pro,Yes,2,144,0,1
+714,Feb 2026,Boxing / MMA,Pro,No,5,108,11,0
+715,Aug 2026,BJJ,Basic,No,9,131,6,0
+716,Nov 2026,Fitness,Pro,No,10,143,16,0
+717,May 2026,Boxing / MMA,Basic,Yes,6,148,11,0
+718,Mar 2026,Fitness,Pro,No,4,30,17,0
+719,Oct 2026,Dance,Basic,Yes,9,12,3,0
+720,Mar 2026,Boxing / MMA,Basic,Yes,4,149,0,0
+721,Oct 2025,Fitness,Pro,Yes,1,312,7,0
+722,Mar 2026,Fitness,Basic,Yes,9,8,7,1
+723,Nov 2025,BJJ,Pro,No,13,270,13,0
+724,May 2026,Yoga / Pilates,Basic,Yes,7,135,0,0
+725,Feb 2026,Boxing / MMA,Pro,Yes,5,11,2,0
+726,May 2026,BJJ,Basic,No,9,12,10,0
+727,Dec 2025,Boxing / MMA,Pro,No,3,93,6,1
+728,Feb 2026,BJJ,Pro,Yes,10,74,11,0
+729,Nov 2026,BJJ,Premium,Yes,4,240,13,0
+730,May 2026,Boxing / MMA,Basic,Yes,7,79,5,0
+731,Jan 2026,Dance,Pro,Yes,10,223,9,0
+732,Apr 2025,Boxing / MMA,Premium,Yes,6,184,24,0
+733,Apr 2026,BJJ,Basic,No,5,126,9,1
+734,May 2025,Boxing / MMA,Pro,Yes,8,153,9,0
+735,Feb 2026,Boxing / MMA,Pro,Yes,3,32,4,1
+736,Feb 2025,Boxing / MMA,Pro,No,8,248,17,0
+737,May 2026,Fitness,Pro,Yes,6,8,0,1
+738,Apr 2025,Yoga / Pilates,Basic,Yes,5,8,0,0
+739,Nov 2025,BJJ,Pro,No,0,35,17,1
+740,Apr 2025,Boxing / MMA,Basic,Yes,8,8,21,1
+741,Sep 2025,Fitness,Pro,No,10,224,13,1
+742,Jul 2025,BJJ,Premium,Yes,5,158,0,0
+743,Aug 2025,BJJ,Pro,No,13,121,13,0
+744,Sep 2026,Boxing / MMA,Basic,No,1,397,6,0
+745,Apr 2025,BJJ,Premium,Yes,8,123,5,0
+746,Mar 2025,Fitness,Pro,Yes,6,107,8,0
+747,Jul 2025,BJJ,Pro,Yes,4,128,16,0
+748,Nov 2025,Fitness,Basic,Yes,8,25,11,0
+749,Aug 2025,Yoga / Pilates,Premium,No,6,193,7,0
+750,Jan 2026,Boxing / MMA,Basic,No,3,220,0,0
+751,Oct 2026,Boxing / MMA,Premium,No,7,168,20,0
+752,Jun 2025,BJJ,Basic,Yes,7,180,10,0
+753,Nov 2025,Boxing / MMA,Pro,Yes,2,223,11,0
+754,Jun 2025,Boxing / MMA,Pro,Yes,7,8,6,0
+755,Jun 2026,Boxing / MMA,Pro,No,9,8,0,0
+756,May 2025,BJJ,Basic,No,0,8,12,1
+757,Dec 2025,Dance,Basic,Yes,4,184,14,1
+758,Mar 2026,Yoga / Pilates,Pro,Yes,4,157,13,0
+759,May 2025,Fitness,Premium,No,1,246,13,1
+760,Apr 2025,Fitness,Basic,Yes,6,8,10,0
+761,May 2026,Fitness,Premium,Yes,7,129,20,1
+762,Jun 2025,Boxing / MMA,Basic,No,2,8,0,1
+763,Mar 2025,Dance,Pro,Yes,7,122,19,0
+764,Oct 2026,Boxing / MMA,Premium,No,12,76,24,0
+765,Dec 2026,Fitness,Pro,Yes,5,239,17,0
+766,Oct 2025,Fitness,Basic,Yes,2,126,17,0
+767,May 2025,Fitness,Pro,Yes,5,66,0,0
+768,Feb 2026,BJJ,Pro,Yes,0,229,8,0
+769,Feb 2026,Dance,Pro,Yes,4,190,10,0
+770,Dec 2025,BJJ,Basic,Yes,4,244,23,1
+771,Jul 2026,Yoga / Pilates,Pro,No,4,318,11,0
+772,Oct 2026,Dance,Pro,No,3,8,16,0
+773,Aug 2026,Yoga / Pilates,Pro,Yes,3,324,12,0
+774,Mar 2026,Dance,Pro,Yes,5,270,6,1
+775,Jan 2025,BJJ,Basic,Yes,4,188,6,0
+776,Feb 2026,Boxing / MMA,Pro,Yes,2,163,19,0
+777,Oct 2026,BJJ,Basic,Yes,7,300,20,0
+778,Nov 2025,Yoga / Pilates,Pro,No,5,66,14,1
+779,May 2026,Yoga / Pilates,Pro,Yes,4,166,4,0
+780,Jan 2025,Yoga / Pilates,Pro,No,8,188,16,0
+781,May 2025,BJJ,Basic,Yes,3,183,12,1
+782,Jul 2026,Yoga / Pilates,Pro,Yes,0,157,1,0
+783,Oct 2026,Yoga / Pilates,Basic,Yes,10,35,13,0
+784,Aug 2025,BJJ,Pro,Yes,10,88,20,0
+785,Aug 2025,BJJ,Premium,Yes,3,328,20,0
+786,May 2026,BJJ,Basic,No,10,224,16,0
+787,Apr 2025,Dance,Basic,Yes,3,224,10,0
+788,Dec 2025,Fitness,Premium,Yes,0,258,6,0
+789,Nov 2026,Yoga / Pilates,Basic,No,4,169,7,0
+790,Jun 2026,BJJ,Pro,Yes,7,115,13,0
+791,Jan 2026,Fitness,Pro,Yes,5,14,11,0
+792,Apr 2026,Boxing / MMA,Pro,No,13,159,18,0
+793,Oct 2025,BJJ,Basic,No,4,220,5,1
+794,Jan 2026,Boxing / MMA,Pro,No,6,8,7,0
+795,Dec 2025,BJJ,Pro,Yes,4,8,15,0
+796,Dec 2025,BJJ,Basic,Yes,5,133,15,0
+797,Jun 2025,Boxing / MMA,Pro,No,9,8,0,0
+798,Nov 2026,Fitness,Basic,Yes,7,135,5,0
+799,Nov 2025,Dance,Basic,Yes,2,192,14,1
+800,Jan 2026,BJJ,Pro,Yes,11,103,2,0
+801,Jul 2025,Yoga / Pilates,Pro,Yes,6,24,12,0
+802,May 2025,BJJ,Basic,No,8,240,0,0
+803,Jun 2026,Yoga / Pilates,Basic,Yes,7,172,4,0
+804,Feb 2026,Boxing / MMA,Pro,No,7,223,8,0
+805,Sep 2025,Fitness,Basic,Yes,1,141,18,0
+806,Jul 2026,Boxing / MMA,Basic,Yes,9,8,10,0
+807,Apr 2025,Fitness,Pro,Yes,6,22,8,1
+808,Nov 2025,Fitness,Pro,Yes,13,71,12,0
+809,May 2025,BJJ,Basic,Yes,6,8,16,1
+810,Dec 2025,BJJ,Pro,Yes,8,146,22,0
+811,May 2025,Yoga / Pilates,Premium,Yes,6,79,12,0
+812,Dec 2025,Fitness,Basic,Yes,8,197,4,0
+813,Sep 2026,Dance,Pro,Yes,5,133,7,0
+814,May 2026,Fitness,Pro,Yes,7,8,5,0
+815,Mar 2026,Boxing / MMA,Pro,No,8,125,6,0
+816,Sep 2025,Fitness,Premium,Yes,7,31,12,0
+817,Mar 2025,BJJ,Pro,Yes,6,242,13,0
+818,Mar 2025,BJJ,Basic,Yes,9,355,17,0
+819,Jul 2025,Dance,Pro,No,5,315,1,0
+820,May 2025,BJJ,Basic,No,12,84,2,0
+821,Nov 2025,BJJ,Premium,Yes,2,161,18,0
+822,Sep 2025,Boxing / MMA,Basic,Yes,10,8,1,0
+823,Dec 2025,Boxing / MMA,Premium,Yes,10,103,3,0
+824,Dec 2025,BJJ,Basic,No,8,131,17,0
+825,Dec 2025,BJJ,Premium,Yes,4,266,6,0
+826,Mar 2025,Fitness,Pro,No,6,22,24,0
+827,Nov 2025,BJJ,Pro,Yes,5,62,19,0
+828,Oct 2026,BJJ,Basic,Yes,3,125,2,0
+829,Mar 2026,Fitness,Pro,Yes,13,258,7,0
+830,Apr 2025,Boxing / MMA,Basic,No,0,276,7,0
+831,Dec 2026,Boxing / MMA,Basic,Yes,8,100,5,0
+832,Sep 2026,BJJ,Premium,Yes,9,220,5,0
+833,Jun 2025,Yoga / Pilates,Pro,Yes,7,263,3,0
+834,Apr 2025,Yoga / Pilates,Basic,Yes,3,160,5,1
+835,Apr 2025,Boxing / MMA,Pro,Yes,8,115,5,0
+836,Feb 2026,Boxing / MMA,Basic,Yes,11,8,17,0
+837,Oct 2025,Boxing / MMA,Basic,Yes,12,68,5,0
+838,Feb 2025,Fitness,Basic,No,10,80,0,1
+839,Apr 2026,Boxing / MMA,Pro,Yes,8,74,16,1
+840,Aug 2026,Fitness,Pro,Yes,7,205,13,0
+841,Oct 2026,Boxing / MMA,Premium,Yes,9,8,5,0
+842,Dec 2025,Boxing / MMA,Basic,No,4,52,10,0
+843,Mar 2026,Yoga / Pilates,Basic,Yes,6,8,0,0
+844,Dec 2025,BJJ,Premium,Yes,4,108,5,0
+845,May 2025,Dance,Basic,Yes,4,156,1,0
+846,Apr 2025,Fitness,Pro,Yes,3,8,3,0
+847,Mar 2025,Dance,Premium,Yes,4,98,19,0
+848,Feb 2026,Dance,Pro,No,5,154,4,0
+849,Oct 2025,BJJ,Premium,Yes,5,15,12,0
+850,Dec 2025,Fitness,Basic,Yes,1,58,4,0
+851,Oct 2026,Fitness,Premium,No,14,52,0,0
+852,Jun 2025,Boxing / MMA,Pro,Yes,9,148,11,0
+853,Jun 2025,BJJ,Pro,Yes,8,188,11,0
+854,Apr 2025,Yoga / Pilates,Pro,Yes,5,119,3,0
+855,Jan 2025,Dance,Pro,Yes,11,137,2,0
+856,Feb 2026,BJJ,Pro,Yes,7,8,5,0
+857,Apr 2026,Boxing / MMA,Basic,Yes,6,288,0,0
+858,Mar 2026,Fitness,Pro,Yes,5,163,3,0
+859,Sep 2026,Yoga / Pilates,Premium,Yes,5,141,24,1
+860,Nov 2026,Dance,Basic,Yes,8,199,13,0
+861,Mar 2026,Boxing / MMA,Premium,No,9,51,0,0
+862,Mar 2026,BJJ,Pro,No,6,128,3,0
+863,Aug 2026,Boxing / MMA,Basic,Yes,3,107,7,0
+864,Mar 2025,Yoga / Pilates,Premium,Yes,2,393,1,0
+865,Oct 2026,BJJ,Basic,No,4,207,1,0
+866,Jun 2025,Yoga / Pilates,Basic,Yes,8,171,14,0
+867,Dec 2025,BJJ,Pro,Yes,7,46,21,0
+868,Nov 2026,BJJ,Basic,No,7,176,8,0
+869,Apr 2026,Boxing / MMA,Basic,Yes,2,193,9,0
+870,Oct 2026,BJJ,Basic,Yes,3,129,17,0
+871,Sep 2025,BJJ,Pro,Yes,6,113,13,0
+872,Jun 2025,Yoga / Pilates,Pro,Yes,7,174,10,0
+873,Feb 2025,Fitness,Pro,Yes,9,156,0,0
+874,Feb 2026,Fitness,Basic,Yes,8,267,15,0
+875,Jul 2025,Yoga / Pilates,Pro,Yes,3,48,3,0
+876,Feb 2026,Yoga / Pilates,Basic,Yes,1,79,11,1
+877,May 2025,BJJ,Pro,Yes,5,72,28,0
+878,Feb 2025,Yoga / Pilates,Basic,Yes,5,61,16,1
+879,Sep 2025,Dance,Pro,Yes,5,49,0,0
+880,May 2026,Boxing / MMA,Basic,Yes,4,281,7,0
+881,Feb 2026,BJJ,Pro,No,7,255,10,0
+882,Jan 2026,Yoga / Pilates,Basic,No,9,168,11,1
+883,Apr 2026,Dance,Pro,Yes,7,229,0,0
+884,May 2025,Boxing / MMA,Pro,Yes,7,84,4,0
+885,Feb 2026,Yoga / Pilates,Premium,No,8,8,27,0
+886,Aug 2026,Fitness,Pro,No,3,8,18,0
+887,Jun 2026,Yoga / Pilates,Basic,No,10,259,2,0
+888,Jan 2025,Dance,Basic,Yes,6,114,20,0
+889,Mar 2026,BJJ,Pro,No,7,205,2,0
+890,Sep 2025,Boxing / MMA,Premium,No,7,195,12,0
+891,Jul 2026,Boxing / MMA,Premium,Yes,5,127,11,1
+892,May 2025,Boxing / MMA,Pro,Yes,4,155,6,0
+893,Jul 2026,BJJ,Pro,Yes,4,228,16,0
+894,Feb 2026,BJJ,Pro,Yes,7,157,14,0
+895,Dec 2026,Yoga / Pilates,Basic,Yes,6,157,7,0
+896,Jan 2025,BJJ,Pro,Yes,6,67,0,0
+897,Feb 2026,Boxing / MMA,Pro,Yes,11,328,0,0
+898,Jun 2025,BJJ,Premium,No,5,225,6,0
+899,Oct 2026,Fitness,Basic,No,9,106,13,0
+900,Apr 2025,BJJ,Pro,Yes,5,193,9,0
+901,Apr 2025,BJJ,Basic,Yes,6,68,12,1
+902,Jul 2026,Boxing / MMA,Pro,No,5,177,17,0
+903,May 2026,Fitness,Pro,Yes,5,107,0,0
+904,Apr 2025,Dance,Premium,Yes,8,16,5,0
+905,Apr 2026,Yoga / Pilates,Pro,Yes,7,244,16,0
+906,Feb 2025,Boxing / MMA,Pro,Yes,8,98,10,0
+907,Oct 2026,Yoga / Pilates,Basic,No,2,175,13,0
+908,Jul 2025,Boxing / MMA,Premium,No,2,79,0,0
+909,Jan 2026,Boxing / MMA,Pro,Yes,0,8,10,0
+910,May 2026,BJJ,Pro,Yes,7,8,17,0
+911,Dec 2026,Boxing / MMA,Pro,No,4,178,4,0
+912,Apr 2026,Boxing / MMA,Basic,Yes,9,124,4,0
+913,Mar 2025,BJJ,Basic,Yes,3,234,5,0
+914,Jul 2025,Boxing / MMA,Premium,No,4,10,13,0
+915,Nov 2025,Boxing / MMA,Pro,Yes,2,350,3,0
+916,Oct 2025,Dance,Pro,Yes,4,85,0,0
+917,Jun 2026,Boxing / MMA,Pro,Yes,7,8,3,0
+918,Jul 2025,Boxing / MMA,Pro,Yes,3,8,6,1
+919,Jul 2025,BJJ,Pro,Yes,9,180,3,0
+920,Apr 2026,Fitness,Premium,Yes,4,115,14,0
+921,Mar 2026,Dance,Basic,Yes,4,115,2,0
+922,Apr 2025,Boxing / MMA,Basic,Yes,8,169,15,0
+923,Oct 2026,Fitness,Basic,Yes,3,42,8,0
+924,Aug 2025,Yoga / Pilates,Pro,Yes,5,162,14,0
+925,Dec 2025,BJJ,Premium,Yes,8,8,8,0
+926,Jan 2025,BJJ,Pro,Yes,7,8,12,0
+927,Oct 2026,Boxing / MMA,Pro,No,11,245,7,0
+928,Oct 2025,Yoga / Pilates,Basic,Yes,7,88,4,0
+929,May 2026,BJJ,Premium,No,10,8,1,0
+930,Jan 2026,Fitness,Basic,Yes,1,63,3,1
+931,Mar 2026,BJJ,Pro,Yes,12,78,0,0
+932,Nov 2026,Boxing / MMA,Basic,No,3,94,0,0
+933,Mar 2026,BJJ,Basic,Yes,8,93,6,0
+934,Jul 2026,Dance,Pro,Yes,1,172,12,0
+935,Mar 2025,Boxing / MMA,Basic,No,7,97,8,0
+936,Dec 2026,Boxing / MMA,Pro,Yes,11,296,1,0
+937,Nov 2026,Fitness,Basic,Yes,3,144,3,0
+938,Aug 2025,BJJ,Pro,Yes,10,97,14,0
+939,Jun 2025,BJJ,Basic,No,11,124,31,0
+940,Jan 2026,Yoga / Pilates,Basic,Yes,5,134,13,1
+941,Oct 2025,BJJ,Pro,Yes,9,50,11,0
+942,Aug 2025,Dance,Pro,Yes,9,58,5,0
+943,Jan 2026,Fitness,Pro,No,4,159,19,0
+944,Jun 2025,BJJ,Pro,Yes,3,39,16,0
+945,Oct 2025,BJJ,Basic,No,5,27,3,0
+946,Nov 2025,Boxing / MMA,Basic,No,5,177,9,0
+947,Sep 2026,Fitness,Pro,Yes,6,86,17,0
+948,Feb 2025,Boxing / MMA,Basic,Yes,7,165,12,0
+949,Nov 2025,Yoga / Pilates,Pro,Yes,4,201,2,0
+950,Oct 2025,Yoga / Pilates,Basic,Yes,5,8,0,0
+951,Aug 2026,Dance,Premium,No,6,237,14,0
+952,Mar 2026,BJJ,Pro,Yes,6,174,13,0
+953,May 2025,Boxing / MMA,Basic,No,4,127,18,1
+954,Feb 2025,Fitness,Pro,No,5,147,7,0
+955,Apr 2025,Yoga / Pilates,Basic,Yes,4,256,15,1
+956,Aug 2026,Boxing / MMA,Pro,Yes,1,8,17,0
+957,Jun 2025,Yoga / Pilates,Basic,Yes,9,84,1,0
+958,Dec 2025,Fitness,Pro,No,0,60,9,0
+959,Jul 2025,Dance,Pro,No,3,121,15,1
+960,Dec 2026,Dance,Pro,Yes,5,61,17,0
+961,Apr 2026,Boxing / MMA,Pro,Yes,7,196,8,0
+962,Apr 2025,Fitness,Basic,Yes,10,23,5,0
+963,Jul 2026,Fitness,Basic,Yes,10,137,7,0
+964,Apr 2026,Yoga / Pilates,Basic,Yes,11,161,2,0
+965,Jun 2025,BJJ,Basic,Yes,5,174,13,0
+966,Oct 2026,Fitness,Pro,Yes,10,148,18,0
+967,Apr 2025,Yoga / Pilates,Pro,Yes,10,111,7,0
+968,Sep 2026,BJJ,Basic,Yes,2,125,17,0
+969,Mar 2026,Yoga / Pilates,Basic,Yes,3,8,5,0
+970,Jun 2026,Fitness,Basic,No,6,8,17,0
+971,May 2025,Dance,Basic,Yes,3,45,5,1
+972,Jan 2025,BJJ,Pro,Yes,5,40,0,0
+973,Mar 2025,Yoga / Pilates,Basic,Yes,6,221,4,0
+974,Jul 2026,Boxing / MMA,Premium,Yes,6,133,23,0
+975,Mar 2026,Boxing / MMA,Pro,Yes,9,252,13,1
+976,Oct 2026,Fitness,Pro,Yes,7,12,8,0
+977,Jun 2025,Yoga / Pilates,Pro,Yes,6,110,7,0
+978,Apr 2026,Boxing / MMA,Premium,No,7,123,19,0
+979,Feb 2025,Boxing / MMA,Premium,Yes,2,294,5,0
+980,Aug 2025,BJJ,Basic,Yes,0,74,8,1
+981,Jan 2026,Yoga / Pilates,Basic,Yes,7,155,5,0
+982,May 2025,BJJ,Basic,No,6,260,4,0
+983,Mar 2026,Fitness,Pro,Yes,7,175,1,0
+984,Jul 2025,BJJ,Pro,Yes,4,199,18,1
+985,Jun 2025,Yoga / Pilates,Premium,Yes,10,60,4,0
+986,Apr 2026,Boxing / MMA,Basic,Yes,3,215,9,1
+987,Sep 2026,BJJ,Basic,Yes,7,190,0,0
+988,Jun 2026,Boxing / MMA,Pro,Yes,1,219,2,1
+989,Aug 2026,BJJ,Basic,Yes,4,118,10,0
+990,Jun 2026,BJJ,Basic,Yes,3,38,0,0
+991,Apr 2025,Fitness,Premium,Yes,11,195,21,0
+992,Nov 2026,Yoga / Pilates,Pro,Yes,6,87,17,1
+993,Jun 2026,BJJ,Basic,Yes,8,151,4,0
+994,Feb 2026,Yoga / Pilates,Premium,Yes,9,317,7,0
+995,Sep 2026,BJJ,Basic,Yes,4,33,0,0
+996,Jun 2026,Fitness,Pro,Yes,4,49,12,0
+997,Mar 2025,Boxing / MMA,Pro,Yes,7,127,7,0
+998,Jul 2025,Boxing / MMA,Pro,No,2,71,11,0
+999,Jan 2025,BJJ,Basic,Yes,12,374,3,0
+1000,Jun 2025,Boxing / MMA,Premium,No,6,8,3,1

@@ -1,0 +1,11 @@
+term,odds_ratio,ci_low,ci_high,p_value
+Gym type: Boxing / MMA vs BJJ,1.722,1.058,2.801,0.0288
+Gym type: Yoga / Pilates vs BJJ,1.396,0.806,2.418,0.2341
+Gym type: Fitness vs BJJ,1.829,1.104,3.03,0.0191
+Gym type: Dance vs BJJ,1.631,0.882,3.018,0.1189
+Plan: Pro vs Basic,0.875,0.599,1.28,0.4923
+Plan: Premium vs Basic,0.638,0.385,1.055,0.0798
+Autopay enabled: Yes vs No,0.484,0.34,0.689,0.0001
+Features adopted (per +1 SD = 2.9 features),0.598,0.498,0.718,0.0
+Active members (per +1 SD = 91.8 members),0.917,0.769,1.094,0.3366
+Overdue invoices (per +1 SD = 6.3 %),1.487,1.255,1.762,0.0
